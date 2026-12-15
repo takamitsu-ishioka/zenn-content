@@ -138,4 +138,8 @@ https://kokkai.ndl.go.jp/api.html
 
 https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc
 
+この調査の過程は、PLATON で再生できます。  
+
+https://takamitsu-ishioka.github.io/survival-strategy/platon/on_demand_ad_hoc_statistics/
+
 この記事は Claude Code が下書きし、著者が校閲しました。  
