@@ -1,7 +1,7 @@
 ---
 title: "「AI の課金がすごい」時代に、月 20 ドルで回す ―― AI を部品メーカーにする設計"
 emoji: "🧩"
-type: "tech" # tech: 技術記事 / idea: アイデア記事
+type: "tech"
 topics: ["claudecode", "ai", "llm", "shellscript", "個人開発"]
 published: false
 ---
