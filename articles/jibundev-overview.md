@@ -29,6 +29,27 @@ AI に頼めば、プログラムは手に入ります。でも、多くは「�
 
 中身は、命題（文）と、命題どうしのつながりです。左の木は、それを章ごとに並べて見せているだけです。  
 
+### 芯のデータ構造
+
+では、命題を C++ ではどう持つか。  
+
+Lisp の cons セルです。「命題クラス」や「規則クラス」のような型は、わざと作っていません。  
+
+```cpp
+enum class Kind { Nil, Symbol, String, Cons };
+
+struct Cell {
+    Kind kind;
+    std::string text;           // 名前か語
+    const Cell* car = nullptr;
+    const Cell* cdr = nullptr;
+};
+```
+
+同じ中身のセルは 1 つしか作らず（ハッシュコンシング）、作ったセルは書き換えません。だから、部分の木が同じかどうかは、ポインタの比較 1 回で分かります。  
+
+これは Python で作った LLint を C++ に移す、最初の一歩です。いまできているのは読み書きだけで、上の画面にはまだつながっていません（[ソース](https://github.com/takamitsu-ishioka/llint/blob/main/src/sexpr.hpp)）。  
+
 ## 実例: 愚痴が 8 時間で憲法になった
 
 午前 3 時すぎ、私は自分の AI に文句を言いました。「字が多すぎる」。  
