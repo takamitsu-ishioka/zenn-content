@@ -2,7 +2,7 @@
 title: "JibunDev の全体像 ―― AI に「指示」ではなく「憲法」を渡す"
 emoji: "🐧"
 type: "tech"
-topics: ["claudecode", "ai", "llm", "個人開発", "設計"]
+topics: ["claudecode", "ai", "llm", "個人開発", "lisp"]
 published: false
 ---
 
