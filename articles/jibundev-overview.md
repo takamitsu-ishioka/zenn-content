@@ -127,7 +127,7 @@ flowchart LR
 
 - **利用者の評価はまだありません。** ここに書いた実践は、作者 1 人のものです
 - **素の Claude より良いかは、まだ測っていません。** 一度、目隠しで比べようとして、[自分が「魚」を選んでいた](https://zenn.dev/kisaburo_y/articles/i-was-choosing-the-fish)ことが分かりました。未決着です
-- **Claude Code が憲法を守ったかまでは、確かめていません。** 図のとおりに LLint を通るのは Ghost です。Claude Code は憲法を直接読みます。[理想と現実を並べたページ](https://jibundev.starship.jp/jibundev_model/)も公開しています
+- **Claude Code が憲法を守ったかまでは、確かめていません。** 図のとおりに LLint を通るのは Ghost です。Claude Code は、正本から作った `CLAUDE.md` を、LLint を通さずに読みます。[理想と現実を並べたページ](https://jibundev.starship.jp/jibundev_model/)も公開しています
 - **動作を確かめたのは、日本語版の Windows 11 だけです。** Mac・Linux では憲法と判例だけを試せますが、Mac では確かめていません
 - **Windows Update と同程度に危険です。** 中の AI は、いちいち許可を求めずに作業を進める設定で動き、Windows 側のファイルも読み書きできます。心配な方は、専用の PC に入れてください
 - **インストーラーに署名がありません。** 開くと Windows が警告を出します。中身は文字だけなので、先にメモ帳で読めます
