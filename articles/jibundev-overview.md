@@ -3,7 +3,7 @@ title: "JibunDev の全体像 ―― AI に「指示」ではなく「憲法」�
 emoji: "🐧"
 type: "tech"
 topics: ["claudecode", "ai", "llm", "個人開発", "lisp"]
-published: false
+published: true
 ---
 
 **JibunDev は、あなたの相棒です。暮らしの「段差」を減らします。**  
