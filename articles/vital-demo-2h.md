@@ -3,7 +3,7 @@ title: "かかりつけ医に見せるバイタルモニターを、朝の 2 時
 emoji: "💓"
 type: "idea"
 topics: ["claudecode", "ai", "個人開発", "ヘルスケア", "webbluetooth"]
-published: false
+published: true
 ---
 
 **思いつきから、バンドの注文、サーバー、5 画面のモニターまで（2026-12-22 の AI との会話、AS IS）**
