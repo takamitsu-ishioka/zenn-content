@@ -975,6 +975,7 @@ PC の Chrome にも開いたので、見てください。まだ commit して�
 
 スマホで見ました。  
 とんでもなく「すごそう」な見た目になってます（笑）  
+[VITAL — 心拍ライブ](https://vital.jibundev.starship.jp/live.html)  
 
 **Claude Code**（08:38:40）  
 
