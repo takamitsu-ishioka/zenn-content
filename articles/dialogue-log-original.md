@@ -3,7 +3,7 @@ title: "対話を一言も忘れない AI を、45 分で作るまで"
 emoji: "🐑"
 type: "idea"
 topics: ["claudecode", "ai", "log", "grep", "hooks"]
-published: false
+published: true
 ---
 
 **対話ログの原本を 1 行 1 発言の TSV にし、AI が「眠る」直前に自動で書き残す（2026-12-23 の AI との会話、AS IS）**
