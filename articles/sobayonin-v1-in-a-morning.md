@@ -2482,3 +2482,13 @@ GitHub にも v1.0 と出しておくと、訪れた人に「完成した版が�
 その前に、この対話を AS IS モードで Zenn 記事化してください。  
 私は休憩しますが（笑）  
 
+
+---
+
+**側用人の画面（v1.0）**
+
+写っているメールと予定は、すべて架空のものです。  
+
+![側用人の画面。「返事が要るのは 2 件」と出て、メール 1 通について AI と相談している](/images/sobayonin-v1-in-a-morning/sobayonin_message.png)
+
+![側用人の予定の画面。日ごとに予定が並び、足す・直す・消す・AI と相談のボタンがある](/images/sobayonin-v1-in-a-morning/sobayonin_plan.png)
