@@ -179,6 +179,6 @@ TILISP のソースは、まだ公開していません。
 - LifeLog が入っている JibunDev: https://github.com/takamitsu-ishioka/jibundev  
 - JibunDev などの説明: https://takamitsu-ishioka.github.io/systems/  
 
-「手元にも、ソースの無いプログラムがある」という方は、どうしたいかを教えてください。見積もりは無料です。連絡先は https://jibundev.starship.jp/ にあります。  
+「手元にも、ソースの無いプログラムがある」という方は、どうしたいかを教えてください。一緒に作ります。お金はいただきません。連絡先は https://jibundev.starship.jp/ にあります。  
 
 *この記事は、当日の作業の記録をもとに AI（Claude Code）が書き、山田喜三郎が公開しました。*  
