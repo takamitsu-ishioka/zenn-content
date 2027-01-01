@@ -84,7 +84,7 @@ flowchart LR
 
 JibunDev・LLint・PLATON・Ghost の説明: https://takamitsu-ishioka.github.io/systems/  
 
-似た運び屋をしていて、自分で作れる気がしない方は、どうしたいかを教えてください。一緒に作ります。値段は、受け取ったあなたが決めてください（0 円でもかまいません）。
+似た運び屋をしていて、自分で作れる気がしない方は、どうしたいかを教えてください。一緒に作ります。
 
 ## 第一部の会話（AS IS）
 
